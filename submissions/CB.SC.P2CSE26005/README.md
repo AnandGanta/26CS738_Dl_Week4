@@ -9,6 +9,7 @@
 
 ## Contents
 - `Lab_04.ipynb` – complete notebook containing implementations, experiments, outputs, tables and visualisations.
+- `results` – various visualizations, results tables images, graph plots.
 
 ## Implementation
 
